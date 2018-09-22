@@ -1,4 +1,4 @@
-                                   # Welcome to the ## Apache Camel!
+                                    # Welcome to the Apache Camel!
 
 Camel empowers us to define routing and mediation rules in a variety of domain-specific languages, including a Java-based Fluent API, Spring or Blueprint XML Configuration files, and a Scala DSL. 
 
